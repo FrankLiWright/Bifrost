@@ -1,0 +1,18 @@
+# .NET build output
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+
+# Xcode user state / derived data
+**/xcuserdata/
+**/*.xcuserstate
+DerivedData/
+
+# Local published output (downloaded from GitHub Releases)
+WindowsCompanion/dist/
+
+# macOS metadata
+.DS_Store
+._*
