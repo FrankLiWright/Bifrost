@@ -1,5 +1,9 @@
 # Bifröst
 
+**English** | [简体中文](README.zh-CN.md)
+
+> **iPadOS build note:** The iPadOS app was originally written on a Mac running macOS 13, which is now rather old. Contributions from users on newer macOS/Xcode versions to rebuild and update the IPA are very welcome.
+
 **Bifröst turns an iPad + Apple Pencil into a Windows graphics tablet.**
 
 This repository contains both sides of the connection:
@@ -8,8 +12,6 @@ This repository contains both sides of the connection:
 - **Windows receiver** — `WindowsCompanion/`: C#/.NET 8 WinForms tray application. It injects the stream as real **Windows Ink** pen input (`PT_PEN`), so applications such as Photoshop, Krita, Clip Studio Paint, Affinity Photo, and OneNote receive pressure, tilt, rotation, and hover.
 
 USB is preferred (through Apple's usbmuxd). If USB fails, the receiver falls back to a configured LAN address. No kernel driver, jailbreak, or signed tablet driver is required.
-
-![Bifröst 控制面板](WindowsCompanion/docs/receiver-ui.png)
 
 ## Highlights
 
@@ -39,7 +41,7 @@ USB is preferred (through Apple's usbmuxd). If USB fails, the receiver falls bac
 4. Tilt: in the same panel, set the **Control** to **Pen Tilt** (size, angle, or roundness). A plain round brush does not visibly use tilt unless a Pen Tilt control is enabled.
 5. Make sure Photoshop is the foreground window and runs at the same privilege level as the receiver. Do not run the receiver elevated while Photoshop is not.
 
-Full details, advanced options, diagnostics, and troubleshooting are in **[WindowsCompanion/README.md](WindowsCompanion/README.md)**.
+Full details, advanced options, diagnostics, and troubleshooting are in **[WindowsCompanion/README.en.md](WindowsCompanion/README.en.md)** (English) or **[WindowsCompanion/README.md](WindowsCompanion/README.md)** (简体中文).
 
 ## Build
 
@@ -70,13 +72,16 @@ An unsigned IPA can be produced by GitHub Actions using [`.github/workflows/buil
 Bifrost/                     SwiftUI iPad app sources and Info.plist
 Bifrost.xcodeproj/           Xcode project and shared scheme
 build/Bifrost.ipa            Prebuilt unsigned IPA
-WindowsCompanion/            Windows receiver sources, tests, build script, detailed README
+WindowsCompanion/            Windows receiver sources, tests, build script
+  README.md                  Detailed Windows guide (简体中文)
+  README.en.md               Detailed Windows guide (English)
+README.md / README.zh-CN.md  English / 简体中文 overview
 .github/workflows/           Unsigned IPA build workflow
 LICENSE                      Apache License 2.0
 NOTICE                       Notice
 ```
 
-More files are documented in the Windows README.
+More files are documented in the Windows README (available in English and Chinese).
 
 ## Name and spelling
 

@@ -1,5 +1,7 @@
 # Bifröst 接收端（Windows）
 
+[English](README.en.md) | **简体中文**
+
 把 **iPad + Apple Pencil** 变成 Windows 数位板。
 
 接收端把 iPad 发来的笔数据注入为真实的 **Windows Ink 笔输入（PT_PEN）**，所以 Photoshop、Krita、Clip Studio Paint、Affinity Photo、OneNote 等支持 Windows Ink 的软件可以获得压感、倾斜、旋转和悬停。连接方式优先 **USB**（苹果 usbmuxd 隧道），USB 不可用时自动回退到 **局域网**。
@@ -80,8 +82,6 @@
 
 ## 界面说明
 
-![Bifröst 控制面板](docs/receiver-ui.png)
-
 - **控制面板**：240×400 逻辑像素、3:5 竖版。只有状态、常用四项和连接按钮。
   - 状态：未连接 / 搜索中 / 已连接；已连接时显示 USB/LAN 与映射分辨率。
   - `P / X / Y`：实际注入 Windows Ink 的压感（0–1024）和倾斜角（度）。鼠标模式显示“鼠标模式”。
@@ -93,8 +93,6 @@
   - 诊断：输入后端、合成笔是否可用、采样率、原始压感与 Windows 压感、iPad 姿态、Windows 倾斜、旋转、悬停
   - Photoshop 输入方式检查
   - 实时日志：清空日志、打开日志
-
-![Bifröst 高级窗口](docs/advanced-ui.png)
 
 首次运行显示控制面板；之后若勾选“启动时隐藏”，程序直接进入托盘并开始连接。关闭控制面板也会留在托盘。窗口不设置“始终在最上层”。
 
