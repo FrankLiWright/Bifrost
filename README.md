@@ -80,7 +80,7 @@ More files are documented in the Windows README.
 
 ## Name and spelling
 
-The product and UI use **Bifröst**. Technical identifiers use ASCII **Bifrost** where diacritics are impractical (Xcode project/target and product, bundle identifier, IPA file name). GitHub repository names are restricted to ASCII characters, so the repository is named **bifrost**.
+The product and UI use **Bifröst**. Technical identifiers use ASCII **Bifrost** where diacritics are impractical (Xcode project/target and product, bundle identifier, IPA file name). GitHub repository names are restricted to ASCII characters, so the repository is named **Bifrost**.
 
 ## Known limitations
 
